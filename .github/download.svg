@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="246" height="48" viewBox="0 0 246 48" role="img" aria-label="Скачать для Android">
+  <rect width="246" height="48" rx="8" fill="#c52b72"/>
+  <path d="M34 13v14m-6-6 6 6 6-6m-16 6v5a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5" fill="none" stroke="#fffdfa" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="140" y="30" fill="#fffdfa" font-family="Arial, sans-serif" font-weight="bold" font-size="16" text-anchor="middle">Скачать для Android</text>
+</svg>
